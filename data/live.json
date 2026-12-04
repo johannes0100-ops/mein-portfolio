@@ -3,25 +3,25 @@
  "version": 1,
  "source": "Tradegate",
  "price_field": "bid",
- "updated_at": "2026-12-04T15:54:28+00:00",
+ "updated_at": "2026-12-04T16:08:41+00:00",
  "quotes": {
   "amzn": {
    "bid": 233.8,
    "ask": 233.85,
-   "last": 233.5,
+   "last": 233.8,
    "prev_close": 239.3,
    "high": 239.55,
    "low": 233.05,
-   "delta_pct": -2.42,
-   "trades": 1005.0,
+   "delta_pct": -2.3,
+   "trades": 1028.0,
    "isin": "US0231351067",
    "eur": 233.8,
    "eur_field": "bid",
-   "d1": -2.42
+   "d1": -2.3
   },
   "babcock": {
-   "bid": 14.16,
-   "ask": 14.37,
+   "bid": 14.13,
+   "ask": 14.35,
    "last": 14.22,
    "prev_close": 14.34,
    "high": 14.43,
@@ -29,55 +29,55 @@
    "delta_pct": -0.84,
    "trades": 3.0,
    "isin": "GB0009697037",
-   "eur": 14.16,
+   "eur": 14.13,
    "eur_field": "bid",
    "d1": -0.84
   },
   "bmw": {
-   "bid": 57.54,
-   "ask": 57.56,
-   "last": 57.56,
+   "bid": 57.44,
+   "ask": 57.46,
+   "last": 57.46,
    "prev_close": 56.52,
    "high": 57.66,
    "low": 56.4,
-   "delta_pct": 1.84,
-   "trades": 405.0,
+   "delta_pct": 1.66,
+   "trades": 414.0,
    "isin": "DE0005190003",
-   "eur": 57.54,
+   "eur": 57.44,
    "eur_field": "bid",
-   "d1": 1.84
+   "d1": 1.66
   },
   "nokia": {
-   "bid": 7.3,
-   "ask": 7.306,
-   "last": 7.306,
+   "bid": 7.314,
+   "ask": 7.318,
+   "last": 7.314,
    "prev_close": 7.676,
    "high": 7.538,
    "low": 7.074,
-   "delta_pct": -4.82,
-   "trades": 332.0,
+   "delta_pct": -4.72,
+   "trades": 339.0,
    "isin": "FI0009000681",
-   "eur": 7.3,
+   "eur": 7.314,
    "eur_field": "bid",
-   "d1": -4.82
+   "d1": -4.72
   },
   "spacex": {
-   "bid": 121.82,
-   "ask": 121.86,
-   "last": 121.88,
+   "bid": 121.72,
+   "ask": 121.78,
+   "last": 121.76,
    "prev_close": 128.22,
    "high": 127.0,
    "low": 120.74,
-   "delta_pct": -4.94,
-   "trades": 1518.0,
+   "delta_pct": -5.04,
+   "trades": 1569.0,
    "isin": "US84615Q1031",
-   "eur": 121.82,
+   "eur": 121.72,
    "eur_field": "bid",
-   "d1": -4.94
+   "d1": -5.04
   },
   "vanguard": {
-   "bid": 127.18,
-   "ask": 127.2,
+   "bid": 127.04,
+   "ask": 127.06,
    "last": 127.18,
    "prev_close": 128.62,
    "high": 128.06,
@@ -85,7 +85,7 @@
    "delta_pct": -1.12,
    "trades": 64.0,
    "isin": "IE00BKX55T58",
-   "eur": 127.18,
+   "eur": 127.04,
    "eur_field": "bid",
    "d1": -1.12
   }
@@ -94,7 +94,7 @@
   {
    "id": "rezoom",
    "isin": "DE000A3D19W2",
-   "error": "kein Kurs in der Antwort (Felder: ask, asksize, avg, bid, bidsize, delta, high, last, low, secstate, state, stueck, terms_and_conditions, umsatz, waehrung)"
+   "error": "kein Kurs in der Antwort (Felder: ask, asksize, avg, bid, bidsize, delta, high, last, low, secstate, state, stueck, umsatz, waehrung)"
   }
  ]
 }
