@@ -3,21 +3,21 @@
  "version": 1,
  "source": "Tradegate",
  "price_field": "bid",
- "updated_at": "2026-12-08T18:52:28+00:00",
+ "updated_at": "2026-12-08T19:06:43+00:00",
  "quotes": {
   "amzn": {
    "bid": 239.05,
    "ask": 239.1,
-   "last": 239.35,
+   "last": 239.1,
    "prev_close": 234.8,
    "high": 240.85,
    "low": 235.5,
-   "delta_pct": 1.94,
-   "trades": 888.0,
+   "delta_pct": 1.83,
+   "trades": 902.0,
    "isin": "US0231351067",
    "eur": 239.05,
    "eur_field": "bid",
-   "d1": 1.94
+   "d1": 1.83
   },
   "babcock": {
    "bid": 14.13,
@@ -34,50 +34,50 @@
    "d1": 0.86
   },
   "bmw": {
-   "bid": 56.72,
-   "ask": 57.04,
-   "last": 56.86,
+   "bid": 56.82,
+   "ask": 57.06,
+   "last": 56.8,
    "prev_close": 57.72,
    "high": 58.12,
    "low": 56.58,
-   "delta_pct": -1.49,
-   "trades": 437.0,
+   "delta_pct": -1.59,
+   "trades": 441.0,
    "isin": "DE0005190003",
-   "eur": 56.72,
+   "eur": 56.82,
    "eur_field": "bid",
-   "d1": -1.49
+   "d1": -1.59
   },
   "nokia": {
-   "bid": 7.24,
+   "bid": 7.248,
    "ask": 7.318,
-   "last": 7.242,
+   "last": 7.318,
    "prev_close": 7.186,
    "high": 7.318,
    "low": 7.18,
-   "delta_pct": 0.78,
-   "trades": 170.0,
+   "delta_pct": 1.84,
+   "trades": 171.0,
    "isin": "FI0009000681",
-   "eur": 7.24,
+   "eur": 7.248,
    "eur_field": "bid",
-   "d1": 0.78
+   "d1": 1.84
   },
   "spacex": {
-   "bid": 123.1,
-   "ask": 123.2,
-   "last": 123.12,
+   "bid": 123.12,
+   "ask": 123.18,
+   "last": 123.4,
    "prev_close": 118.08,
    "high": 123.74,
    "low": 117.92,
-   "delta_pct": 4.27,
-   "trades": 1204.0,
+   "delta_pct": 4.51,
+   "trades": 1234.0,
    "isin": "US84615Q1031",
-   "eur": 123.1,
+   "eur": 123.12,
    "eur_field": "bid",
-   "d1": 4.27
+   "d1": 4.51
   },
   "vanguard": {
-   "bid": 125.6,
-   "ask": 125.74,
+   "bid": 125.72,
+   "ask": 125.86,
    "last": 125.78,
    "prev_close": 125.3,
    "high": 126.2,
@@ -85,7 +85,7 @@
    "delta_pct": 0.38,
    "trades": 74.0,
    "isin": "IE00BKX55T58",
-   "eur": 125.6,
+   "eur": 125.72,
    "eur_field": "bid",
    "d1": 0.38
   }
