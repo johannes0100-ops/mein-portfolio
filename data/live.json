@@ -3,7 +3,7 @@
  "version": 1,
  "source": "Tradegate",
  "price_field": "bid",
- "updated_at": "2026-12-24T13:43:27+00:00",
+ "updated_at": "2026-12-24T19:33:52+00:00",
  "quotes": {
   "amzn": {
    "bid": 255.85,
@@ -76,8 +76,8 @@
    "d1": 3.46
   },
   "vanguard": {
-   "bid": 128.72,
-   "ask": 128.9,
+   "bid": 128.7,
+   "ask": 128.88,
    "last": 128.52,
    "prev_close": 127.4,
    "high": 128.66,
@@ -85,7 +85,7 @@
    "delta_pct": 0.88,
    "trades": 117.0,
    "isin": "IE00BKX55T58",
-   "eur": 128.72,
+   "eur": 128.7,
    "eur_field": "bid",
    "d1": 0.88
   }
