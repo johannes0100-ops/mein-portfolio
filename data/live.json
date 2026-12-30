@@ -3,7 +3,7 @@
  "version": 1,
  "source": "Tradegate",
  "price_field": "bid",
- "updated_at": "2026-12-30T14:09:24+00:00",
+ "updated_at": "2026-12-30T20:26:51+00:00",
  "quotes": {
   "amzn": {
    "bid": 259.1,
@@ -20,8 +20,8 @@
    "d1": 0.52
   },
   "babcock": {
-   "bid": 14.82,
-   "ask": 15.04,
+   "bid": 14.96,
+   "ask": 15.18,
    "last": 14.87,
    "prev_close": 14.96,
    "high": 15.04,
@@ -29,7 +29,7 @@
    "delta_pct": -1.65,
    "trades": 7.0,
    "isin": "GB0009697037",
-   "eur": 14.82,
+   "eur": 14.96,
    "eur_field": "bid",
    "d1": -1.65
   },
@@ -48,8 +48,8 @@
    "d1": 0.13
   },
   "nokia": {
-   "bid": 7.876,
-   "ask": 7.88,
+   "bid": 7.826,
+   "ask": 7.848,
    "last": 7.872,
    "prev_close": 7.874,
    "high": 7.894,
@@ -57,7 +57,7 @@
    "delta_pct": 1.23,
    "trades": 159.0,
    "isin": "FI0009000681",
-   "eur": 7.876,
+   "eur": 7.826,
    "eur_field": "bid",
    "d1": 1.23
   },
@@ -76,8 +76,8 @@
    "d1": 0.66
   },
   "vanguard": {
-   "bid": 129.88,
-   "ask": 130.04,
+   "bid": 128.6,
+   "ask": 128.76,
    "last": 130.12,
    "prev_close": 130.14,
    "high": 130.14,
@@ -85,7 +85,7 @@
    "delta_pct": 0.49,
    "trades": 87.0,
    "isin": "IE00BKX55T58",
-   "eur": 129.88,
+   "eur": 128.6,
    "eur_field": "bid",
    "d1": 0.49
   }
